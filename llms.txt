@@ -4,6 +4,7 @@
 문의: 010-5661-7878
 
 ## 글
+- [아우디 브레이크 '끼익' 소리, 패드부터 갈기 전에 녹·이물질·가이드 핀을 먼저 보세요 | 아우디 기술 문서로 정리](https://honghyungju.github.io/autosupply/posts/2026-12-24_아우디브레이크.html)
 - [BMW 서스펜션 스프링이 부러졌다면? 한쪽만 갈아도 되는지, 중고로 사도 되는지부터 보세요](https://honghyungju.github.io/autosupply/posts/2026-12-23_BMW서스펜션.html)
 - [벤츠 본넷 앞쪽 도장 기포, 부분 도색으로 될까 교체할까? 알루미늄 부식 구분법과 탈거품 확인 포인트](https://honghyungju.github.io/autosupply/posts/2026-12-22_벤츠본넷.html)
 - [아우디 헤드램프 중고 탈거품, 북미 사양인지 국내 사양인지부터 확인하세요 | 같은 모양 다른 데이터](https://honghyungju.github.io/autosupply/posts/2026-12-21_아우디헤드램프.html)
